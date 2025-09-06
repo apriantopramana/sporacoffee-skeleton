@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "723247746644",
+    "project_id": "spora-coffee-app",
+    "storage_bucket": "spora-coffee-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723247746644:android:6ba3c2006e8701b5e5e7c1",
+        "android_client_info": {
+          "package_name": "com.sporacoffee.spora_coffee"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "723247746644-pobf7a793o5tu0s8p0i8sm0amo5f0qbf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sporacoffee.spora_coffee",
+            "certificate_hash": "e26e0958c22eef4e728e54ee770bcc06e8905e5c"
+          }
+        },
+        {
+          "client_id": "723247746644-akqkms441hq8eqvo9s144tls46sb5g5r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnUFZGBdRUjtzmaYuTigSkxeYOFsT-wvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "723247746644-akqkms441hq8eqvo9s144tls46sb5g5r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
